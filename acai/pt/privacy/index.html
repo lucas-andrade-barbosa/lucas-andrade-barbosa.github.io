@@ -17,9 +17,9 @@
 <meta property="og:image" content="https://lucas-andrade-barbosa.github.io/acai/img/card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#faf8fb">
-<script src="/acai/theme.js?eb070f0a"></script>
+<script src="/acai/theme.js?70dc322b"></script>
 <link rel="icon" href="/acai/img/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/acai/style.css?eb070f0a">
+<link rel="stylesheet" href="/acai/style.css?70dc322b">
 <script src="/acai/menu.js" defer></script>
 </head>
 <body>
@@ -27,7 +27,7 @@
 <header class="head"><div class="wrap">
 <a class="logo" href="/acai/pt/"><picture><source media="not all" data-dark="all" srcset="/acai/img/logo-dark.svg"><img src="/acai/img/logo-light.svg" alt="Açaí" width="103" height="40"></picture></a>
 <button class="open" type="button" popovertarget="menu">Menu</button>
-<nav id="menu" popover><a href="/acai/pt/#does">O que ele faz</a><a href="/acai/pt/#data">Seus dados</a><a href="/acai/pt/#google">Google Agenda</a><a href="/acai/pt/privacy/">Política de privacidade</a><a href="/acai/privacy/" lang="en" hreflang="en">English</a><a class="get" href="https://github.com/lucas-andrade-barbosa/acai/releases/latest">Baixar para Windows</a></nav>
+<nav id="menu" popover><a href="/acai/pt/#does">O que ele faz</a><a href="/acai/pt/#data">Seus dados</a><a href="/acai/pt/#google">Google Agenda</a><a href="/acai/pt/privacy/">Política de privacidade</a><a href="/acai/privacy/" lang="en" hreflang="en">English</a><a class="get" href="https://github.com/lucas-andrade-barbosa/acai/releases/latest">Baixar o Açaí</a></nav>
 </div></header>
 <main id="main">
 <div class="wrap paper"><article><h1>Política de privacidade do Açaí</h1>
@@ -35,7 +35,7 @@
 <p>O Açaí é um programa gratuito e de código aberto que grava, transcreve e escreve as notas das suas reuniões no seu computador. Ele não tem conta própria, e nós não temos nenhum servidor que receba os seus dados. Ninguém do projeto vê as suas notas, as suas gravações nem a sua agenda.</p>
 <p>Esta página diz o que o Açaí faz com os seus dados, e com os dados que recebe do Google quando você conecta a sua agenda. Se houver diferença entre os dois idiomas, vale o texto em inglês.</p>
 <h2>O que o Açaí guarda no seu computador</h2>
-<ul><li>Notas, transcrições, pessoas, conversas, anexos e configurações, em <code>%APPDATA%\Acai</code>. Esses arquivos não são criptografados.</li><li>Os eventos das agendas que você conecta, no mesmo lugar.</li><li>As chaves e os acessos dos serviços que você conecta, criptografados pelo Windows.</li><li>O som de uma reunião só até virar texto, a não ser que você escolha guardar. Se uma parte não puder ser transcrita, o som dela fica na nota até você apagar.</li></ul>
+<ul><li>Notas, transcrições, pessoas, conversas, anexos e configurações, em <code>%APPDATA%\Acai</code> no Windows, <code>~/Library/Application Support/Acai</code> no Mac e <code>~/.config/Acai</code> no Linux. Esses arquivos não são criptografados.</li><li>Os eventos das agendas que você conecta, no mesmo lugar.</li><li>As chaves e os acessos dos serviços que você conecta, criptografados pelo Windows, pelas Chaves no Mac, e pelo GNOME Keyring ou KWallet no Linux. Sem nenhum desses dois, o Linux guarda com uma proteção fraca, e o aplicativo avisa.</li><li>O som de uma reunião só até virar texto, a não ser que você escolha guardar. Se uma parte não puder ser transcrita, o som dela fica na nota até você apagar.</li></ul>
 <p>O Açaí não envia dados de uso nem relatórios de erro, e não mostra anúncios.</p>
 <h2>Google Agenda</h2>
 <p>Conectar o Google Agenda é opcional. Você entra na página do próprio Google, no seu navegador. O Açaí nunca vê a sua senha.</p>

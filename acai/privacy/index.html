@@ -17,9 +17,9 @@
 <meta property="og:image" content="https://lucas-andrade-barbosa.github.io/acai/img/card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#faf8fb">
-<script src="/acai/theme.js?eb070f0a"></script>
+<script src="/acai/theme.js?70dc322b"></script>
 <link rel="icon" href="/acai/img/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/acai/style.css?eb070f0a">
+<link rel="stylesheet" href="/acai/style.css?70dc322b">
 <script src="/acai/menu.js" defer></script>
 </head>
 <body>
@@ -27,7 +27,7 @@
 <header class="head"><div class="wrap">
 <a class="logo" href="/acai/"><picture><source media="not all" data-dark="all" srcset="/acai/img/logo-dark.svg"><img src="/acai/img/logo-light.svg" alt="Açaí" width="103" height="40"></picture></a>
 <button class="open" type="button" popovertarget="menu">Menu</button>
-<nav id="menu" popover><a href="/acai/#does">What it does</a><a href="/acai/#data">Your data</a><a href="/acai/#google">Google Calendar</a><a href="/acai/privacy/">Privacy policy</a><a href="/acai/pt/privacy/" lang="pt-BR" hreflang="pt-BR">Português</a><a class="get" href="https://github.com/lucas-andrade-barbosa/acai/releases/latest">Download for Windows</a></nav>
+<nav id="menu" popover><a href="/acai/#does">What it does</a><a href="/acai/#data">Your data</a><a href="/acai/#google">Google Calendar</a><a href="/acai/privacy/">Privacy policy</a><a href="/acai/pt/privacy/" lang="pt-BR" hreflang="pt-BR">Português</a><a class="get" href="https://github.com/lucas-andrade-barbosa/acai/releases/latest">Download Açaí</a></nav>
 </div></header>
 <main id="main">
 <div class="wrap paper"><article><h1>Açaí privacy policy</h1>
@@ -35,7 +35,7 @@
 <p>Açaí is a free, open source program for your computer that records, transcribes and writes the notes of your meetings. It has no account of its own, and we run no server that receives your data. Nobody in the project can see your notes, your recordings or your calendar.</p>
 <p>This page says what Açaí does with your data, and with the data it gets from Google when you connect your calendar.</p>
 <h2>What Açaí keeps on your computer</h2>
-<ul><li>Notes, transcripts, people, chats, attached files and settings, in <code>%APPDATA%\Acai</code>. These files are not encrypted.</li><li>The events of the calendars you connect, in the same place.</li><li>The keys and sign-ins of the services you connect, encrypted by Windows.</li><li>The sound of a meeting only until it becomes text, unless you choose to keep it. If a part cannot be transcribed, its sound stays in the note until you delete it.</li></ul>
+<ul><li>Notes, transcripts, people, chats, attached files and settings, in <code>%APPDATA%\Acai</code> on Windows, <code>~/Library/Application Support/Acai</code> on a Mac and <code>~/.config/Acai</code> on Linux. These files are not encrypted.</li><li>The events of the calendars you connect, in the same place.</li><li>The keys and sign-ins of the services you connect, encrypted by Windows, by the Keychain on a Mac, and by GNOME Keyring or KWallet on Linux. Without either of those two, Linux keeps them with weak protection, and the app says so.</li><li>The sound of a meeting only until it becomes text, unless you choose to keep it. If a part cannot be transcribed, its sound stays in the note until you delete it.</li></ul>
 <p>Açaí sends no usage data and no error reports, and shows no ads.</p>
 <h2>Google Calendar</h2>
 <p>Connecting Google Calendar is optional. You sign in on Google's own page, in your browser. Açaí never sees your password.</p>
